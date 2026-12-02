@@ -1,8 +1,32 @@
 {
   "source": "CISA Known Exploited Vulnerabilities Catalog",
   "sourceUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "items": [
+    {
+      "name": "CVE-2026-125160",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · TYPO3 TYPO3 CMS",
+        "ru": "Эксплуатируемая уязвимость · TYPO3 TYPO3 CMS"
+      },
+      "sev": "high",
+      "days": 2,
+      "active": true,
+      "desc": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacke"
+    },
+    {
+      "name": "CVE-2026-61500",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · Rejetto HTTP File Server (HFS)",
+        "ru": "Эксплуатируемая уязвимость · Rejetto HTTP File Server (HFS)"
+      },
+      "sev": "high",
+      "days": 2,
+      "active": true,
+      "desc": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictab"
+    },
     {
       "name": "CVE-2026-120705",
       "cat": "vulnerability",
@@ -11,7 +35,7 @@
         "ru": "Эксплуатируемая уязвимость · OSGeo GeoServer"
       },
       "sev": "high",
-      "days": 3,
+      "days": 5,
       "active": true,
       "desc": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or "
     },
@@ -23,7 +47,7 @@
         "ru": "Эксплуатируемая уязвимость · OSGeo GeoServer"
       },
       "sev": "high",
-      "days": 3,
+      "days": 5,
       "active": true,
       "desc": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a p"
     },
@@ -35,7 +59,7 @@
         "ru": "Эксплуатируемая уязвимость · Drupal Core"
       },
       "sev": "high",
-      "days": 3,
+      "days": 5,
       "active": true,
       "desc": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of th"
     },
@@ -47,7 +71,7 @@
         "ru": "Эксплуатируемая уязвимость · Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router"
       },
       "sev": "high",
-      "days": 5,
+      "days": 7,
       "active": true,
       "desc": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router contain an OS command injection vulnerability that could allow a remote attacker to execute arbitrary commands as root via a speci"
     },
@@ -59,7 +83,7 @@
         "ru": "Эксплуатируемая уязвимость · Vates Xen Orchestra"
       },
       "sev": "high",
-      "days": 5,
+      "days": 7,
       "active": true,
       "desc": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a "
     },
@@ -71,7 +95,7 @@
         "ru": "Эксплуатируемая уязвимость · Danfoss AK-SM 800A Series"
       },
       "sev": "high",
-      "days": 5,
+      "days": 7,
       "active": true,
       "desc": "Danfoss AK-SM 800A Series contains an improper authentication vulnerability that could allow an attacker to generate a web report exposing sensitive information, including internal IP addresses, usernames, and store name"
     },
@@ -83,7 +107,7 @@
         "ru": "Эксплуатируемая уязвимость · Danfoss AK-SM 800A Series"
       },
       "sev": "high",
-      "days": 5,
+      "days": 7,
       "active": true,
       "desc": "Danfoss AK-SM 800A Series contains a path traversal vulnerability that could allow an attacker to access and read underlying server system files via the XML interface."
     },
@@ -95,7 +119,7 @@
         "ru": "Эксплуатируемая уязвимость · Danfoss AK-SM 800A Series"
       },
       "sev": "high",
-      "days": 5,
+      "days": 7,
       "active": true,
       "desc": "Danfoss AK-SM 800A Series contains an improper input validation vulnerability that could allow a remote attacker to run arbitrary commands on the affected system."
     },
@@ -107,7 +131,7 @@
         "ru": "Эксплуатируемая уязвимость · Mitel MiCollab"
       },
       "sev": "high",
-      "days": 5,
+      "days": 7,
       "active": true,
       "desc": "Mitel MiCollab contains a not failing securely vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to bypass authentication controls and perform unauthorize"
     },
@@ -119,33 +143,9 @@
         "ru": "Эксплуатируемая уязвимость · Mitel MiCollab"
       },
       "sev": "high",
-      "days": 5,
+      "days": 7,
       "active": true,
       "desc": "Mitel MiCollab contains an unrestricted upload of file with dangerous type vulnerability in the Audio, Web and Video Conferencing (AWV) component due to insufficient file type validation that could allow an unauthenticat"
-    },
-    {
-      "name": "CVE-2026-133311",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · Mitel MiCollab",
-        "ru": "Эксплуатируемая уязвимость · Mitel MiCollab"
-      },
-      "sev": "high",
-      "days": 5,
-      "active": true,
-      "desc": "Mitel MiCollab contains a weak authentication vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to access sensitive information using a specific system-ge"
-    },
-    {
-      "name": "CVE-2026-133303",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · Mitel MiCollab",
-        "ru": "Эксплуатируемая уязвимость · Mitel MiCollab"
-      },
-      "sev": "high",
-      "days": 5,
-      "active": true,
-      "desc": "Mitel MiCollab contains an XML injection vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary commands using pre-staged malicious conte"
     }
   ]
 }
