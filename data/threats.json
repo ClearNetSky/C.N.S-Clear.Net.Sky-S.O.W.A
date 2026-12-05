@@ -1,8 +1,44 @@
 {
   "source": "CISA Known Exploited Vulnerabilities Catalog",
   "sourceUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "items": [
+    {
+      "name": "CVE-2026-139934",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · Microsoft Azure API Management (APIM)",
+        "ru": "Эксплуатируемая уязвимость · Microsoft Azure API Management (APIM)"
+      },
+      "sev": "high",
+      "days": 1,
+      "active": true,
+      "desc": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthoriz"
+    },
+    {
+      "name": "CVE-2026-80325",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · Ping Identity PingIDM",
+        "ru": "Эксплуатируемая уязвимость · Ping Identity PingIDM"
+      },
+      "sev": "high",
+      "days": 1,
+      "active": true,
+      "desc": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This"
+    },
+    {
+      "name": "CVE-2026-80326",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · Ping Identity PingIDM",
+        "ru": "Эксплуатируемая уязвимость · Ping Identity PingIDM"
+      },
+      "sev": "high",
+      "days": 1,
+      "active": true,
+      "desc": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to ob"
+    },
     {
       "name": "CVE-2026-87887",
       "cat": "vulnerability",
@@ -11,7 +47,7 @@
         "ru": "Эксплуатируемая уязвимость · Acronis Acronis Backup"
       },
       "sev": "high",
-      "days": 1,
+      "days": 2,
       "active": true,
       "desc": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure."
     },
@@ -23,7 +59,7 @@
         "ru": "Эксплуатируемая уязвимость · TYPO3 TYPO3 CMS"
       },
       "sev": "high",
-      "days": 4,
+      "days": 5,
       "active": true,
       "desc": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacke"
     },
@@ -35,7 +71,7 @@
         "ru": "Эксплуатируемая уязвимость · Rejetto HTTP File Server (HFS)"
       },
       "sev": "high",
-      "days": 4,
+      "days": 5,
       "active": true,
       "desc": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictab"
     },
@@ -47,7 +83,7 @@
         "ru": "Эксплуатируемая уязвимость · OSGeo GeoServer"
       },
       "sev": "high",
-      "days": 7,
+      "days": 8,
       "active": true,
       "desc": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or "
     },
@@ -59,7 +95,7 @@
         "ru": "Эксплуатируемая уязвимость · OSGeo GeoServer"
       },
       "sev": "high",
-      "days": 7,
+      "days": 8,
       "active": true,
       "desc": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a p"
     },
@@ -71,7 +107,7 @@
         "ru": "Эксплуатируемая уязвимость · Drupal Core"
       },
       "sev": "high",
-      "days": 7,
+      "days": 8,
       "active": true,
       "desc": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of th"
     },
@@ -83,7 +119,7 @@
         "ru": "Эксплуатируемая уязвимость · Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router"
       },
       "sev": "high",
-      "days": 9,
+      "days": 10,
       "active": true,
       "desc": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router contain an OS command injection vulnerability that could allow a remote attacker to execute arbitrary commands as root via a speci"
     },
@@ -95,7 +131,7 @@
         "ru": "Эксплуатируемая уязвимость · Vates Xen Orchestra"
       },
       "sev": "high",
-      "days": 9,
+      "days": 10,
       "active": true,
       "desc": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a "
     },
@@ -107,45 +143,9 @@
         "ru": "Эксплуатируемая уязвимость · Danfoss AK-SM 800A Series"
       },
       "sev": "high",
-      "days": 9,
+      "days": 10,
       "active": true,
       "desc": "Danfoss AK-SM 800A Series contains an improper authentication vulnerability that could allow an attacker to generate a web report exposing sensitive information, including internal IP addresses, usernames, and store name"
-    },
-    {
-      "name": "CVE-2023-25914",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · Danfoss AK-SM 800A Series",
-        "ru": "Эксплуатируемая уязвимость · Danfoss AK-SM 800A Series"
-      },
-      "sev": "high",
-      "days": 9,
-      "active": true,
-      "desc": "Danfoss AK-SM 800A Series contains a path traversal vulnerability that could allow an attacker to access and read underlying server system files via the XML interface."
-    },
-    {
-      "name": "CVE-2023-25915",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · Danfoss AK-SM 800A Series",
-        "ru": "Эксплуатируемая уязвимость · Danfoss AK-SM 800A Series"
-      },
-      "sev": "high",
-      "days": 9,
-      "active": true,
-      "desc": "Danfoss AK-SM 800A Series contains an improper input validation vulnerability that could allow a remote attacker to run arbitrary commands on the affected system."
-    },
-    {
-      "name": "CVE-2026-133324",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · Mitel MiCollab",
-        "ru": "Эксплуатируемая уязвимость · Mitel MiCollab"
-      },
-      "sev": "high",
-      "days": 9,
-      "active": true,
-      "desc": "Mitel MiCollab contains a not failing securely vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to bypass authentication controls and perform unauthorize"
     }
   ]
 }
