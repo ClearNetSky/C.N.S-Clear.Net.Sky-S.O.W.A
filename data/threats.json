@@ -1,8 +1,80 @@
 {
   "source": "CISA Known Exploited Vulnerabilities Catalog",
   "sourceUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "items": [
+    {
+      "name": "CVE-2026-23871",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · Meta Platforms WhatsApp",
+        "ru": "Эксплуатируемая уязвимость · Meta Platforms WhatsApp"
+      },
+      "sev": "high",
+      "days": 0,
+      "active": true,
+      "desc": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted "
+    },
+    {
+      "name": "CVE-2026-52910",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · Linux Kernel",
+        "ru": "Эксплуатируемая уязвимость · Linux Kernel"
+      },
+      "sev": "high",
+      "days": 0,
+      "active": true,
+      "desc": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-fre"
+    },
+    {
+      "name": "CVE-2026-142748",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · Microsoft .NET Framework",
+        "ru": "Эксплуатируемая уязвимость · Microsoft .NET Framework"
+      },
+      "sev": "high",
+      "days": 0,
+      "active": true,
+      "desc": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path pro"
+    },
+    {
+      "name": "CVE-2026-145717",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · F5 BIG-IP APM",
+        "ru": "Эксплуатируемая уязвимость · F5 BIG-IP APM"
+      },
+      "sev": "high",
+      "days": 0,
+      "active": true,
+      "desc": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured"
+    },
+    {
+      "name": "CVE-2026-144435",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · F5 AI Guardrails and Red Team",
+        "ru": "Эксплуатируемая уязвимость · F5 AI Guardrails and Red Team"
+      },
+      "sev": "high",
+      "days": 0,
+      "active": true,
+      "desc": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high"
+    },
+    {
+      "name": "CVE-2026-131530",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · Cisco Secure Email Gateway",
+        "ru": "Эксплуатируемая уязвимость · Cisco Secure Email Gateway"
+      },
+      "sev": "high",
+      "days": 0,
+      "active": true,
+      "desc": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated"
+    },
     {
       "name": "CVE-2026-145693",
       "cat": "vulnerability",
@@ -11,7 +83,7 @@
         "ru": "Эксплуатируемая уязвимость · Microsoft Exchange Server"
       },
       "sev": "high",
-      "days": 1,
+      "days": 2,
       "active": true,
       "desc": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a"
     },
@@ -23,7 +95,7 @@
         "ru": "Эксплуатируемая уязвимость · Microsoft Azure API Management (APIM)"
       },
       "sev": "high",
-      "days": 4,
+      "days": 5,
       "active": true,
       "desc": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthoriz"
     },
@@ -35,7 +107,7 @@
         "ru": "Эксплуатируемая уязвимость · Ping Identity PingIDM"
       },
       "sev": "high",
-      "days": 4,
+      "days": 5,
       "active": true,
       "desc": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This"
     },
@@ -47,7 +119,7 @@
         "ru": "Эксплуатируемая уязвимость · Ping Identity PingIDM"
       },
       "sev": "high",
-      "days": 4,
+      "days": 5,
       "active": true,
       "desc": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to ob"
     },
@@ -59,7 +131,7 @@
         "ru": "Эксплуатируемая уязвимость · Acronis Acronis Backup"
       },
       "sev": "high",
-      "days": 5,
+      "days": 6,
       "active": true,
       "desc": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure."
     },
@@ -71,81 +143,9 @@
         "ru": "Эксплуатируемая уязвимость · TYPO3 TYPO3 CMS"
       },
       "sev": "high",
-      "days": 8,
+      "days": 9,
       "active": true,
       "desc": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacke"
-    },
-    {
-      "name": "CVE-2026-61500",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · Rejetto HTTP File Server (HFS)",
-        "ru": "Эксплуатируемая уязвимость · Rejetto HTTP File Server (HFS)"
-      },
-      "sev": "high",
-      "days": 8,
-      "active": true,
-      "desc": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictab"
-    },
-    {
-      "name": "CVE-2026-120705",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · OSGeo GeoServer",
-        "ru": "Эксплуатируемая уязвимость · OSGeo GeoServer"
-      },
-      "sev": "high",
-      "days": 11,
-      "active": true,
-      "desc": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or "
-    },
-    {
-      "name": "CVE-2026-129243",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · OSGeo GeoServer",
-        "ru": "Эксплуатируемая уязвимость · OSGeo GeoServer"
-      },
-      "sev": "high",
-      "days": 11,
-      "active": true,
-      "desc": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a p"
-    },
-    {
-      "name": "CVE-2026-136716",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · Drupal Core",
-        "ru": "Эксплуатируемая уязвимость · Drupal Core"
-      },
-      "sev": "high",
-      "days": 11,
-      "active": true,
-      "desc": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of th"
-    },
-    {
-      "name": "CVE-2026-103406",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router",
-        "ru": "Эксплуатируемая уязвимость · Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router"
-      },
-      "sev": "high",
-      "days": 13,
-      "active": true,
-      "desc": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router contain an OS command injection vulnerability that could allow a remote attacker to execute arbitrary commands as root via a speci"
-    },
-    {
-      "name": "CVE-2026-133469",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · Vates Xen Orchestra",
-        "ru": "Эксплуатируемая уязвимость · Vates Xen Orchestra"
-      },
-      "sev": "high",
-      "days": 13,
-      "active": true,
-      "desc": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a "
     }
   ]
 }
