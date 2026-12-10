@@ -1,8 +1,56 @@
 {
   "source": "CISA Known Exploited Vulnerabilities Catalog",
   "sourceUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "items": [
+    {
+      "name": "CVE-2026-136858",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · JetBrains TeamCity",
+        "ru": "Эксплуатируемая уязвимость · JetBrains TeamCity"
+      },
+      "sev": "high",
+      "days": 0,
+      "active": true,
+      "desc": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authori"
+    },
+    {
+      "name": "CVE-2026-147577",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · Fortinet FortiAnalyzer and FortiManager",
+        "ru": "Эксплуатируемая уязвимость · Fortinet FortiAnalyzer and FortiManager"
+      },
+      "sev": "high",
+      "days": 0,
+      "active": true,
+      "desc": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS request"
+    },
+    {
+      "name": "CVE-2026-0342",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · Palo Alto Networks PAN-OS",
+        "ru": "Эксплуатируемая уязвимость · Palo Alto Networks PAN-OS"
+      },
+      "sev": "high",
+      "days": 0,
+      "active": true,
+      "desc": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firew"
+    },
+    {
+      "name": "CVE-2026-105519",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · Microsoft Windows",
+        "ru": "Эксплуатируемая уязвимость · Microsoft Windows"
+      },
+      "sev": "high",
+      "days": 0,
+      "active": true,
+      "desc": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requ"
+    },
     {
       "name": "CVE-2026-23871",
       "cat": "vulnerability",
@@ -11,7 +59,7 @@
         "ru": "Эксплуатируемая уязвимость · Meta Platforms WhatsApp"
       },
       "sev": "high",
-      "days": 0,
+      "days": 1,
       "active": true,
       "desc": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted "
     },
@@ -23,7 +71,7 @@
         "ru": "Эксплуатируемая уязвимость · Linux Kernel"
       },
       "sev": "high",
-      "days": 0,
+      "days": 1,
       "active": true,
       "desc": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-fre"
     },
@@ -34,8 +82,8 @@
         "en": "Exploited vulnerability · Microsoft .NET Framework",
         "ru": "Эксплуатируемая уязвимость · Microsoft .NET Framework"
       },
-      "sev": "high",
-      "days": 0,
+      "sev": "critical",
+      "days": 1,
       "active": true,
       "desc": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path pro"
     },
@@ -47,7 +95,7 @@
         "ru": "Эксплуатируемая уязвимость · F5 BIG-IP APM"
       },
       "sev": "high",
-      "days": 0,
+      "days": 1,
       "active": true,
       "desc": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured"
     },
@@ -59,7 +107,7 @@
         "ru": "Эксплуатируемая уязвимость · F5 AI Guardrails and Red Team"
       },
       "sev": "high",
-      "days": 0,
+      "days": 1,
       "active": true,
       "desc": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high"
     },
@@ -71,7 +119,7 @@
         "ru": "Эксплуатируемая уязвимость · Cisco Secure Email Gateway"
       },
       "sev": "high",
-      "days": 0,
+      "days": 1,
       "active": true,
       "desc": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated"
     },
@@ -83,7 +131,7 @@
         "ru": "Эксплуатируемая уязвимость · Microsoft Exchange Server"
       },
       "sev": "high",
-      "days": 2,
+      "days": 3,
       "active": true,
       "desc": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a"
     },
@@ -95,57 +143,9 @@
         "ru": "Эксплуатируемая уязвимость · Microsoft Azure API Management (APIM)"
       },
       "sev": "high",
-      "days": 5,
-      "active": true,
-      "desc": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthoriz"
-    },
-    {
-      "name": "CVE-2026-80325",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · Ping Identity PingIDM",
-        "ru": "Эксплуатируемая уязвимость · Ping Identity PingIDM"
-      },
-      "sev": "high",
-      "days": 5,
-      "active": true,
-      "desc": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This"
-    },
-    {
-      "name": "CVE-2026-80326",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · Ping Identity PingIDM",
-        "ru": "Эксплуатируемая уязвимость · Ping Identity PingIDM"
-      },
-      "sev": "high",
-      "days": 5,
-      "active": true,
-      "desc": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to ob"
-    },
-    {
-      "name": "CVE-2026-87887",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · Acronis Acronis Backup",
-        "ru": "Эксплуатируемая уязвимость · Acronis Acronis Backup"
-      },
-      "sev": "high",
       "days": 6,
       "active": true,
-      "desc": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure."
-    },
-    {
-      "name": "CVE-2026-125160",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · TYPO3 TYPO3 CMS",
-        "ru": "Эксплуатируемая уязвимость · TYPO3 TYPO3 CMS"
-      },
-      "sev": "high",
-      "days": 9,
-      "active": true,
-      "desc": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacke"
+      "desc": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthoriz"
     }
   ]
 }
