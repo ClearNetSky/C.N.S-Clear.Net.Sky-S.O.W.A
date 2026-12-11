@@ -1,8 +1,20 @@
 {
   "source": "CISA Known Exploited Vulnerabilities Catalog",
   "sourceUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": [
+    {
+      "name": "CVE-2026-140097",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · Vite Vite",
+        "ru": "Эксплуатируемая уязвимость · Vite Vite"
+      },
+      "sev": "high",
+      "days": 0,
+      "active": true,
+      "desc": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary cod"
+    },
     {
       "name": "CVE-2026-136858",
       "cat": "vulnerability",
@@ -11,7 +23,7 @@
         "ru": "Эксплуатируемая уязвимость · JetBrains TeamCity"
       },
       "sev": "high",
-      "days": 0,
+      "days": 1,
       "active": true,
       "desc": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authori"
     },
@@ -23,7 +35,7 @@
         "ru": "Эксплуатируемая уязвимость · Fortinet FortiAnalyzer and FortiManager"
       },
       "sev": "high",
-      "days": 0,
+      "days": 1,
       "active": true,
       "desc": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS request"
     },
@@ -35,7 +47,7 @@
         "ru": "Эксплуатируемая уязвимость · Palo Alto Networks PAN-OS"
       },
       "sev": "high",
-      "days": 0,
+      "days": 1,
       "active": true,
       "desc": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firew"
     },
@@ -47,7 +59,7 @@
         "ru": "Эксплуатируемая уязвимость · Microsoft Windows"
       },
       "sev": "high",
-      "days": 0,
+      "days": 1,
       "active": true,
       "desc": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requ"
     },
@@ -59,7 +71,7 @@
         "ru": "Эксплуатируемая уязвимость · Meta Platforms WhatsApp"
       },
       "sev": "high",
-      "days": 1,
+      "days": 2,
       "active": true,
       "desc": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted "
     },
@@ -71,7 +83,7 @@
         "ru": "Эксплуатируемая уязвимость · Linux Kernel"
       },
       "sev": "high",
-      "days": 1,
+      "days": 2,
       "active": true,
       "desc": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-fre"
     },
@@ -83,7 +95,7 @@
         "ru": "Эксплуатируемая уязвимость · Microsoft .NET Framework"
       },
       "sev": "critical",
-      "days": 1,
+      "days": 2,
       "active": true,
       "desc": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path pro"
     },
@@ -95,7 +107,7 @@
         "ru": "Эксплуатируемая уязвимость · F5 BIG-IP APM"
       },
       "sev": "high",
-      "days": 1,
+      "days": 2,
       "active": true,
       "desc": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured"
     },
@@ -107,7 +119,7 @@
         "ru": "Эксплуатируемая уязвимость · F5 AI Guardrails and Red Team"
       },
       "sev": "high",
-      "days": 1,
+      "days": 2,
       "active": true,
       "desc": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high"
     },
@@ -119,7 +131,7 @@
         "ru": "Эксплуатируемая уязвимость · Cisco Secure Email Gateway"
       },
       "sev": "high",
-      "days": 1,
+      "days": 2,
       "active": true,
       "desc": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated"
     },
@@ -131,21 +143,9 @@
         "ru": "Эксплуатируемая уязвимость · Microsoft Exchange Server"
       },
       "sev": "high",
-      "days": 3,
+      "days": 4,
       "active": true,
       "desc": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a"
-    },
-    {
-      "name": "CVE-2026-139934",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · Microsoft Azure API Management (APIM)",
-        "ru": "Эксплуатируемая уязвимость · Microsoft Azure API Management (APIM)"
-      },
-      "sev": "high",
-      "days": 6,
-      "active": true,
-      "desc": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthoriz"
     }
   ]
 }
