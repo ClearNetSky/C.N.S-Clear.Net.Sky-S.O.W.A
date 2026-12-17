@@ -1,151 +1,151 @@
 {
   "source": "CISA Known Exploited Vulnerabilities Catalog",
   "sourceUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
     {
-      "name": "CVE-2026-142119",
+      "name": "CVE-2022-32793",
       "cat": "vulnerability",
       "type": {
-        "en": "Exploited vulnerability · ONLYOFFICE Workspace",
-        "ru": "Эксплуатируемая уязвимость · ONLYOFFICE Workspace"
+        "en": "Exploited vulnerability · Apple Multiple Products",
+        "ru": "Эксплуатируемая уязвимость · Apple Multiple Products"
       },
       "sev": "high",
       "days": 1,
       "active": true,
-      "desc": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allo"
+      "desc": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory."
     },
     {
-      "name": "CVE-2026-123903",
+      "name": "CVE-2022-26771",
       "cat": "vulnerability",
       "type": {
-        "en": "Exploited vulnerability · Broadcom VMware vCenter Server",
-        "ru": "Эксплуатируемая уязвимость · Broadcom VMware vCenter Server"
+        "en": "Exploited vulnerability · Apple Multiple Products",
+        "ru": "Эксплуатируемая уязвимость · Apple Multiple Products"
       },
       "sev": "high",
       "days": 1,
       "active": true,
-      "desc": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authenticati"
+      "desc": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfa"
     },
     {
-      "name": "CVE-2026-140097",
+      "name": "CVE-2024-3157",
       "cat": "vulnerability",
       "type": {
-        "en": "Exploited vulnerability · Vite Vite",
-        "ru": "Эксплуатируемая уязвимость · Vite Vite"
+        "en": "Exploited vulnerability · Google Chromium",
+        "ru": "Эксплуатируемая уязвимость · Google Chromium"
       },
       "sev": "high",
-      "days": 5,
+      "days": 1,
       "active": true,
-      "desc": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary cod"
+      "desc": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gest"
     },
     {
-      "name": "CVE-2026-136858",
+      "name": "CVE-2026-120017",
       "cat": "vulnerability",
       "type": {
-        "en": "Exploited vulnerability · JetBrains TeamCity",
-        "ru": "Эксплуатируемая уязвимость · JetBrains TeamCity"
+        "en": "Exploited vulnerability · SAP NetWeaver AS ABAP and ABAP Platform",
+        "ru": "Эксплуатируемая уязвимость · SAP NetWeaver AS ABAP and ABAP Platform"
       },
       "sev": "high",
-      "days": 6,
+      "days": 1,
       "active": true,
-      "desc": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authori"
+      "desc": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and i"
     },
     {
-      "name": "CVE-2026-147577",
+      "name": "CVE-2025-29927",
       "cat": "vulnerability",
       "type": {
-        "en": "Exploited vulnerability · Fortinet FortiAnalyzer and FortiManager",
-        "ru": "Эксплуатируемая уязвимость · Fortinet FortiAnalyzer and FortiManager"
+        "en": "Exploited vulnerability · Vercel Next.js",
+        "ru": "Эксплуатируемая уязвимость · Vercel Next.js"
       },
       "sev": "high",
-      "days": 6,
+      "days": 1,
       "active": true,
-      "desc": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS request"
+      "desc": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized"
     },
     {
-      "name": "CVE-2026-0342",
+      "name": "CVE-2026-86934",
       "cat": "vulnerability",
       "type": {
-        "en": "Exploited vulnerability · Palo Alto Networks PAN-OS",
-        "ru": "Эксплуатируемая уязвимость · Palo Alto Networks PAN-OS"
+        "en": "Exploited vulnerability · Claris FileMaker Server",
+        "ru": "Эксплуатируемая уязвимость · Claris FileMaker Server"
       },
       "sev": "high",
-      "days": 6,
+      "days": 1,
       "active": true,
-      "desc": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firew"
+      "desc": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML W"
     },
     {
-      "name": "CVE-2026-105519",
+      "name": "CVE-2026-58072",
       "cat": "vulnerability",
       "type": {
-        "en": "Exploited vulnerability · Microsoft Windows",
-        "ru": "Эксплуатируемая уязвимость · Microsoft Windows"
+        "en": "Exploited vulnerability · Veeam Service Provider Console",
+        "ru": "Эксплуатируемая уязвимость · Veeam Service Provider Console"
       },
       "sev": "high",
-      "days": 6,
+      "days": 1,
       "active": true,
-      "desc": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requ"
+      "desc": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution."
     },
     {
-      "name": "CVE-2026-23871",
+      "name": "CVE-2026-58073",
       "cat": "vulnerability",
       "type": {
-        "en": "Exploited vulnerability · Meta Platforms WhatsApp",
-        "ru": "Эксплуатируемая уязвимость · Meta Platforms WhatsApp"
+        "en": "Exploited vulnerability · Veeam Service Provider Console",
+        "ru": "Эксплуатируемая уязвимость · Veeam Service Provider Console"
       },
       "sev": "high",
-      "days": 7,
+      "days": 1,
       "active": true,
-      "desc": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted "
+      "desc": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s creden"
     },
     {
-      "name": "CVE-2026-52910",
+      "name": "CVE-2026-41225",
       "cat": "vulnerability",
       "type": {
-        "en": "Exploited vulnerability · Linux Kernel",
-        "ru": "Эксплуатируемая уязвимость · Linux Kernel"
+        "en": "Exploited vulnerability · F5 BIG-IP",
+        "ru": "Эксплуатируемая уязвимость · F5 BIG-IP"
       },
       "sev": "high",
-      "days": 7,
+      "days": 1,
       "active": true,
-      "desc": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-fre"
+      "desc": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run a"
     },
     {
-      "name": "CVE-2026-142748",
+      "name": "CVE-2025-54249",
       "cat": "vulnerability",
       "type": {
-        "en": "Exploited vulnerability · Microsoft .NET Framework",
-        "ru": "Эксплуатируемая уязвимость · Microsoft .NET Framework"
-      },
-      "sev": "critical",
-      "days": 7,
-      "active": true,
-      "desc": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path pro"
-    },
-    {
-      "name": "CVE-2026-145717",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · F5 BIG-IP APM",
-        "ru": "Эксплуатируемая уязвимость · F5 BIG-IP APM"
+        "en": "Exploited vulnerability · Adobe Experience Manager",
+        "ru": "Эксплуатируемая уязвимость · Adobe Experience Manager"
       },
       "sev": "high",
-      "days": 7,
+      "days": 1,
       "active": true,
-      "desc": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured"
+      "desc": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access"
     },
     {
-      "name": "CVE-2026-144435",
+      "name": "CVE-2025-4576",
       "cat": "vulnerability",
       "type": {
-        "en": "Exploited vulnerability · F5 AI Guardrails and Red Team",
-        "ru": "Эксплуатируемая уязвимость · F5 AI Guardrails and Red Team"
+        "en": "Exploited vulnerability · Liferay Portal and DXP",
+        "ru": "Эксплуатируемая уязвимость · Liferay Portal and DXP"
       },
       "sev": "high",
-      "days": 7,
+      "days": 1,
       "active": true,
-      "desc": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high"
+      "desc": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image captio"
+    },
+    {
+      "name": "CVE-2025-4123",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · Grafana Grafana",
+        "ru": "Эксплуатируемая уязвимость · Grafana Grafana"
+      },
+      "sev": "high",
+      "days": 1,
+      "active": true,
+      "desc": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrar"
     }
   ]
 }
