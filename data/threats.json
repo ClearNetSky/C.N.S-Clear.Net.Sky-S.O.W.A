@@ -1,8 +1,44 @@
 {
   "source": "CISA Known Exploited Vulnerabilities Catalog",
   "sourceUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "items": [
+    {
+      "name": "CVE-2026-151754",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · Barracuda Networks Email Security Gateway (ESG)",
+        "ru": "Эксплуатируемая уязвимость · Barracuda Networks Email Security Gateway (ESG)"
+      },
+      "sev": "high",
+      "days": 1,
+      "active": true,
+      "desc": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Succes"
+    },
+    {
+      "name": "CVE-2026-154269",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · Drupal Core",
+        "ru": "Эксплуатируемая уязвимость · Drupal Core"
+      },
+      "sev": "high",
+      "days": 1,
+      "active": true,
+      "desc": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit thi"
+    },
+    {
+      "name": "CVE-2026-133146",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · Ping Identity PingAM",
+        "ru": "Эксплуатируемая уязвимость · Ping Identity PingAM"
+      },
+      "sev": "high",
+      "days": 1,
+      "active": true,
+      "desc": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The iss"
+    },
     {
       "name": "CVE-2022-32793",
       "cat": "vulnerability",
@@ -11,7 +47,7 @@
         "ru": "Эксплуатируемая уязвимость · Apple Multiple Products"
       },
       "sev": "high",
-      "days": 1,
+      "days": 2,
       "active": true,
       "desc": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory."
     },
@@ -23,7 +59,7 @@
         "ru": "Эксплуатируемая уязвимость · Apple Multiple Products"
       },
       "sev": "high",
-      "days": 1,
+      "days": 2,
       "active": true,
       "desc": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfa"
     },
@@ -35,7 +71,7 @@
         "ru": "Эксплуатируемая уязвимость · Google Chromium"
       },
       "sev": "high",
-      "days": 1,
+      "days": 2,
       "active": true,
       "desc": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gest"
     },
@@ -47,7 +83,7 @@
         "ru": "Эксплуатируемая уязвимость · SAP NetWeaver AS ABAP and ABAP Platform"
       },
       "sev": "high",
-      "days": 1,
+      "days": 2,
       "active": true,
       "desc": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and i"
     },
@@ -59,7 +95,7 @@
         "ru": "Эксплуатируемая уязвимость · Vercel Next.js"
       },
       "sev": "high",
-      "days": 1,
+      "days": 2,
       "active": true,
       "desc": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized"
     },
@@ -71,7 +107,7 @@
         "ru": "Эксплуатируемая уязвимость · Claris FileMaker Server"
       },
       "sev": "high",
-      "days": 1,
+      "days": 2,
       "active": true,
       "desc": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML W"
     },
@@ -83,7 +119,7 @@
         "ru": "Эксплуатируемая уязвимость · Veeam Service Provider Console"
       },
       "sev": "high",
-      "days": 1,
+      "days": 2,
       "active": true,
       "desc": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution."
     },
@@ -95,7 +131,7 @@
         "ru": "Эксплуатируемая уязвимость · Veeam Service Provider Console"
       },
       "sev": "high",
-      "days": 1,
+      "days": 2,
       "active": true,
       "desc": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s creden"
     },
@@ -107,45 +143,9 @@
         "ru": "Эксплуатируемая уязвимость · F5 BIG-IP"
       },
       "sev": "high",
-      "days": 1,
+      "days": 2,
       "active": true,
       "desc": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run a"
-    },
-    {
-      "name": "CVE-2025-54249",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · Adobe Experience Manager",
-        "ru": "Эксплуатируемая уязвимость · Adobe Experience Manager"
-      },
-      "sev": "high",
-      "days": 1,
-      "active": true,
-      "desc": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access"
-    },
-    {
-      "name": "CVE-2025-4576",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · Liferay Portal and DXP",
-        "ru": "Эксплуатируемая уязвимость · Liferay Portal and DXP"
-      },
-      "sev": "high",
-      "days": 1,
-      "active": true,
-      "desc": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image captio"
-    },
-    {
-      "name": "CVE-2025-4123",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · Grafana Grafana",
-        "ru": "Эксплуатируемая уязвимость · Grafana Grafana"
-      },
-      "sev": "high",
-      "days": 1,
-      "active": true,
-      "desc": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrar"
     }
   ]
 }
