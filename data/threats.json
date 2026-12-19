@@ -1,8 +1,128 @@
 {
   "source": "CISA Known Exploited Vulnerabilities Catalog",
   "sourceUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "items": [
+    {
+      "name": "CVE-2026-152070",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · Acronis Acronis Backup",
+        "ru": "Эксплуатируемая уязвимость · Acronis Acronis Backup"
+      },
+      "sev": "high",
+      "days": 1,
+      "active": true,
+      "desc": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation."
+    },
+    {
+      "name": "CVE-2026-152079",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · Acronis Acronis Backup",
+        "ru": "Эксплуатируемая уязвимость · Acronis Acronis Backup"
+      },
+      "sev": "high",
+      "days": 1,
+      "active": true,
+      "desc": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation."
+    },
+    {
+      "name": "CVE-2026-146888",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · Mitel MiCollab",
+        "ru": "Эксплуатируемая уязвимость · Mitel MiCollab"
+      },
+      "sev": "high",
+      "days": 1,
+      "active": true,
+      "desc": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled"
+    },
+    {
+      "name": "CVE-2026-146879",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · Mitel MiCollab",
+        "ru": "Эксплуатируемая уязвимость · Mitel MiCollab"
+      },
+      "sev": "high",
+      "days": 1,
+      "active": true,
+      "desc": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferenci"
+    },
+    {
+      "name": "CVE-2026-146868",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · Mitel MiCollab and MiVoice",
+        "ru": "Эксплуатируемая уязвимость · Mitel MiCollab and MiVoice"
+      },
+      "sev": "high",
+      "days": 1,
+      "active": true,
+      "desc": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated"
+    },
+    {
+      "name": "CVE-2026-146859",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · Mitel MiCollab",
+        "ru": "Эксплуатируемая уязвимость · Mitel MiCollab"
+      },
+      "sev": "high",
+      "days": 1,
+      "active": true,
+      "desc": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary"
+    },
+    {
+      "name": "CVE-2026-146857",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · Mitel MiCollab",
+        "ru": "Эксплуатируемая уязвимость · Mitel MiCollab"
+      },
+      "sev": "high",
+      "days": 1,
+      "active": true,
+      "desc": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection a"
+    },
+    {
+      "name": "CVE-2026-155117",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · Mitel MiCollab",
+        "ru": "Эксплуатируемая уязвимость · Mitel MiCollab"
+      },
+      "sev": "high",
+      "days": 1,
+      "active": true,
+      "desc": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due "
+    },
+    {
+      "name": "CVE-2026-155111",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · Mitel MiCollab",
+        "ru": "Эксплуатируемая уязвимость · Mitel MiCollab"
+      },
+      "sev": "high",
+      "days": 1,
+      "active": true,
+      "desc": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged m"
+    },
+    {
+      "name": "CVE-2026-155112",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · Mitel MiCollab",
+        "ru": "Эксплуатируемая уязвимость · Mitel MiCollab"
+      },
+      "sev": "high",
+      "days": 1,
+      "active": true,
+      "desc": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the sy"
+    },
     {
       "name": "CVE-2026-151754",
       "cat": "vulnerability",
@@ -11,7 +131,7 @@
         "ru": "Эксплуатируемая уязвимость · Barracuda Networks Email Security Gateway (ESG)"
       },
       "sev": "high",
-      "days": 1,
+      "days": 2,
       "active": true,
       "desc": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Succes"
     },
@@ -23,129 +143,9 @@
         "ru": "Эксплуатируемая уязвимость · Drupal Core"
       },
       "sev": "high",
-      "days": 1,
+      "days": 2,
       "active": true,
       "desc": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit thi"
-    },
-    {
-      "name": "CVE-2026-133146",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · Ping Identity PingAM",
-        "ru": "Эксплуатируемая уязвимость · Ping Identity PingAM"
-      },
-      "sev": "high",
-      "days": 1,
-      "active": true,
-      "desc": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The iss"
-    },
-    {
-      "name": "CVE-2022-32793",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · Apple Multiple Products",
-        "ru": "Эксплуатируемая уязвимость · Apple Multiple Products"
-      },
-      "sev": "high",
-      "days": 2,
-      "active": true,
-      "desc": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory."
-    },
-    {
-      "name": "CVE-2022-26771",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · Apple Multiple Products",
-        "ru": "Эксплуатируемая уязвимость · Apple Multiple Products"
-      },
-      "sev": "high",
-      "days": 2,
-      "active": true,
-      "desc": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfa"
-    },
-    {
-      "name": "CVE-2024-3157",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · Google Chromium",
-        "ru": "Эксплуатируемая уязвимость · Google Chromium"
-      },
-      "sev": "high",
-      "days": 2,
-      "active": true,
-      "desc": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gest"
-    },
-    {
-      "name": "CVE-2026-120017",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · SAP NetWeaver AS ABAP and ABAP Platform",
-        "ru": "Эксплуатируемая уязвимость · SAP NetWeaver AS ABAP and ABAP Platform"
-      },
-      "sev": "high",
-      "days": 2,
-      "active": true,
-      "desc": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and i"
-    },
-    {
-      "name": "CVE-2025-29927",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · Vercel Next.js",
-        "ru": "Эксплуатируемая уязвимость · Vercel Next.js"
-      },
-      "sev": "high",
-      "days": 2,
-      "active": true,
-      "desc": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized"
-    },
-    {
-      "name": "CVE-2026-86934",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · Claris FileMaker Server",
-        "ru": "Эксплуатируемая уязвимость · Claris FileMaker Server"
-      },
-      "sev": "high",
-      "days": 2,
-      "active": true,
-      "desc": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML W"
-    },
-    {
-      "name": "CVE-2026-58072",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · Veeam Service Provider Console",
-        "ru": "Эксплуатируемая уязвимость · Veeam Service Provider Console"
-      },
-      "sev": "high",
-      "days": 2,
-      "active": true,
-      "desc": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution."
-    },
-    {
-      "name": "CVE-2026-58073",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · Veeam Service Provider Console",
-        "ru": "Эксплуатируемая уязвимость · Veeam Service Provider Console"
-      },
-      "sev": "high",
-      "days": 2,
-      "active": true,
-      "desc": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s creden"
-    },
-    {
-      "name": "CVE-2026-41225",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · F5 BIG-IP",
-        "ru": "Эксплуатируемая уязвимость · F5 BIG-IP"
-      },
-      "sev": "high",
-      "days": 2,
-      "active": true,
-      "desc": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run a"
     }
   ]
 }
