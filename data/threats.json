@@ -1,7 +1,7 @@
 {
   "source": "CISA Known Exploited Vulnerabilities Catalog",
   "sourceUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "items": [
     {
       "name": "CVE-2026-152070",
@@ -11,7 +11,7 @@
         "ru": "Эксплуатируемая уязвимость · Acronis Acronis Backup"
       },
       "sev": "high",
-      "days": 3,
+      "days": 4,
       "active": true,
       "desc": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation."
     },
@@ -23,7 +23,7 @@
         "ru": "Эксплуатируемая уязвимость · Acronis Acronis Backup"
       },
       "sev": "high",
-      "days": 3,
+      "days": 4,
       "active": true,
       "desc": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation."
     },
@@ -35,7 +35,7 @@
         "ru": "Эксплуатируемая уязвимость · Mitel MiCollab"
       },
       "sev": "high",
-      "days": 3,
+      "days": 4,
       "active": true,
       "desc": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled"
     },
@@ -47,7 +47,7 @@
         "ru": "Эксплуатируемая уязвимость · Mitel MiCollab"
       },
       "sev": "high",
-      "days": 3,
+      "days": 4,
       "active": true,
       "desc": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferenci"
     },
@@ -59,7 +59,7 @@
         "ru": "Эксплуатируемая уязвимость · Mitel MiCollab and MiVoice"
       },
       "sev": "high",
-      "days": 3,
+      "days": 4,
       "active": true,
       "desc": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated"
     },
@@ -71,7 +71,7 @@
         "ru": "Эксплуатируемая уязвимость · Mitel MiCollab"
       },
       "sev": "high",
-      "days": 3,
+      "days": 4,
       "active": true,
       "desc": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary"
     },
@@ -83,7 +83,7 @@
         "ru": "Эксплуатируемая уязвимость · Mitel MiCollab"
       },
       "sev": "high",
-      "days": 3,
+      "days": 4,
       "active": true,
       "desc": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection a"
     },
@@ -95,7 +95,7 @@
         "ru": "Эксплуатируемая уязвимость · Mitel MiCollab"
       },
       "sev": "high",
-      "days": 3,
+      "days": 4,
       "active": true,
       "desc": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due "
     },
@@ -107,7 +107,7 @@
         "ru": "Эксплуатируемая уязвимость · Mitel MiCollab"
       },
       "sev": "high",
-      "days": 3,
+      "days": 4,
       "active": true,
       "desc": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged m"
     },
@@ -119,7 +119,7 @@
         "ru": "Эксплуатируемая уязвимость · Mitel MiCollab"
       },
       "sev": "high",
-      "days": 3,
+      "days": 4,
       "active": true,
       "desc": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the sy"
     },
@@ -131,7 +131,7 @@
         "ru": "Эксплуатируемая уязвимость · Barracuda Networks Email Security Gateway (ESG)"
       },
       "sev": "high",
-      "days": 4,
+      "days": 5,
       "active": true,
       "desc": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Succes"
     },
@@ -143,7 +143,7 @@
         "ru": "Эксплуатируемая уязвимость · Drupal Core"
       },
       "sev": "high",
-      "days": 4,
+      "days": 5,
       "active": true,
       "desc": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit thi"
     }
