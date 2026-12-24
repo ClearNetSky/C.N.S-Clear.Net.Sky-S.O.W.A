@@ -1,8 +1,56 @@
 {
   "source": "CISA Known Exploited Vulnerabilities Catalog",
   "sourceUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "items": [
+    {
+      "name": "CVE-2026-156442",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · Quantum CatDV",
+        "ru": "Эксплуатируемая уязвимость · Quantum CatDV"
+      },
+      "sev": "high",
+      "days": 1,
+      "active": true,
+      "desc": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity ove"
+    },
+    {
+      "name": "CVE-2026-156441",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · Quantum CatDV",
+        "ru": "Эксплуатируемая уязвимость · Quantum CatDV"
+      },
+      "sev": "high",
+      "days": 1,
+      "active": true,
+      "desc": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account t"
+    },
+    {
+      "name": "CVE-2026-125615",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · Six Apart Movable Type",
+        "ru": "Эксплуатируемая уязвимость · Six Apart Movable Type"
+      },
+      "sev": "high",
+      "days": 1,
+      "active": true,
+      "desc": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request."
+    },
+    {
+      "name": "CVE-2026-144980",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · Six Apart Movable Type",
+        "ru": "Эксплуатируемая уязвимость · Six Apart Movable Type"
+      },
+      "sev": "high",
+      "days": 1,
+      "active": true,
+      "desc": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints."
+    },
     {
       "name": "CVE-2026-138442",
       "cat": "vulnerability",
@@ -11,7 +59,7 @@
         "ru": "Эксплуатируемая уязвимость · ServiceNow ServiceNow AI Platform"
       },
       "sev": "high",
-      "days": 1,
+      "days": 2,
       "active": true,
       "desc": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and "
     },
@@ -23,7 +71,7 @@
         "ru": "Эксплуатируемая уязвимость · Apple iOS and iPadOS"
       },
       "sev": "high",
-      "days": 1,
+      "days": 2,
       "active": true,
       "desc": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution."
     },
@@ -35,7 +83,7 @@
         "ru": "Эксплуатируемая уязвимость · Acronis Acronis Backup"
       },
       "sev": "high",
-      "days": 5,
+      "days": 6,
       "active": true,
       "desc": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation."
     },
@@ -47,7 +95,7 @@
         "ru": "Эксплуатируемая уязвимость · Acronis Acronis Backup"
       },
       "sev": "high",
-      "days": 5,
+      "days": 6,
       "active": true,
       "desc": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation."
     },
@@ -59,7 +107,7 @@
         "ru": "Эксплуатируемая уязвимость · Mitel MiCollab"
       },
       "sev": "high",
-      "days": 5,
+      "days": 6,
       "active": true,
       "desc": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled"
     },
@@ -71,7 +119,7 @@
         "ru": "Эксплуатируемая уязвимость · Mitel MiCollab"
       },
       "sev": "high",
-      "days": 5,
+      "days": 6,
       "active": true,
       "desc": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferenci"
     },
@@ -83,7 +131,7 @@
         "ru": "Эксплуатируемая уязвимость · Mitel MiCollab and MiVoice"
       },
       "sev": "high",
-      "days": 5,
+      "days": 6,
       "active": true,
       "desc": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated"
     },
@@ -95,57 +143,9 @@
         "ru": "Эксплуатируемая уязвимость · Mitel MiCollab"
       },
       "sev": "high",
-      "days": 5,
+      "days": 6,
       "active": true,
       "desc": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary"
-    },
-    {
-      "name": "CVE-2026-146857",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · Mitel MiCollab",
-        "ru": "Эксплуатируемая уязвимость · Mitel MiCollab"
-      },
-      "sev": "high",
-      "days": 5,
-      "active": true,
-      "desc": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection a"
-    },
-    {
-      "name": "CVE-2026-155117",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · Mitel MiCollab",
-        "ru": "Эксплуатируемая уязвимость · Mitel MiCollab"
-      },
-      "sev": "high",
-      "days": 5,
-      "active": true,
-      "desc": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due "
-    },
-    {
-      "name": "CVE-2026-155111",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · Mitel MiCollab",
-        "ru": "Эксплуатируемая уязвимость · Mitel MiCollab"
-      },
-      "sev": "high",
-      "days": 5,
-      "active": true,
-      "desc": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged m"
-    },
-    {
-      "name": "CVE-2026-155112",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · Mitel MiCollab",
-        "ru": "Эксплуатируемая уязвимость · Mitel MiCollab"
-      },
-      "sev": "high",
-      "days": 5,
-      "active": true,
-      "desc": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the sy"
     }
   ]
 }
