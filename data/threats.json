@@ -1,8 +1,56 @@
 {
   "source": "CISA Known Exploited Vulnerabilities Catalog",
   "sourceUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "items": [
+    {
+      "name": "CVE-2026-161211",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · Validator Nu.Validator",
+        "ru": "Эксплуатируемая уязвимость · Validator Nu.Validator"
+      },
+      "sev": "high",
+      "days": 1,
+      "active": true,
+      "desc": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result"
+    },
+    {
+      "name": "CVE-2026-52728",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · pluginsGLPI GenericObject",
+        "ru": "Эксплуатируемая уязвимость · pluginsGLPI GenericObject"
+      },
+      "sev": "high",
+      "days": 1,
+      "active": true,
+      "desc": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into"
+    },
+    {
+      "name": "CVE-2020-15175",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · GLPI Project / Teclib GLPI",
+        "ru": "Эксплуатируемая уязвимость · GLPI Project / Teclib GLPI"
+      },
+      "sev": "high",
+      "days": 1,
+      "active": true,
+      "desc": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess fi"
+    },
+    {
+      "name": "CVE-2026-149358",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · CAREL boss Supervisors",
+        "ru": "Эксплуатируемая уязвимость · CAREL boss Supervisors"
+      },
+      "sev": "high",
+      "days": 1,
+      "active": true,
+      "desc": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successfu"
+    },
     {
       "name": "CVE-2026-152654",
       "cat": "vulnerability",
@@ -11,7 +59,7 @@
         "ru": "Эксплуатируемая уязвимость · SonicWall SMA1000 Appliances"
       },
       "sev": "high",
-      "days": 1,
+      "days": 2,
       "active": true,
       "desc": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface"
     },
@@ -23,7 +71,7 @@
         "ru": "Эксплуатируемая уязвимость · Six Apart Movable Type"
       },
       "sev": "high",
-      "days": 1,
+      "days": 2,
       "active": true,
       "desc": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code."
     },
@@ -35,7 +83,7 @@
         "ru": "Эксплуатируемая уязвимость · Rocket Software Rocket Terminal Emulator"
       },
       "sev": "high",
-      "days": 1,
+      "days": 2,
       "active": true,
       "desc": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application a"
     },
@@ -47,7 +95,7 @@
         "ru": "Эксплуатируемая уязвимость · Quantum CatDV"
       },
       "sev": "high",
-      "days": 6,
+      "days": 7,
       "active": true,
       "desc": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity ove"
     },
@@ -59,7 +107,7 @@
         "ru": "Эксплуатируемая уязвимость · Quantum CatDV"
       },
       "sev": "high",
-      "days": 6,
+      "days": 7,
       "active": true,
       "desc": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account t"
     },
@@ -71,7 +119,7 @@
         "ru": "Эксплуатируемая уязвимость · Six Apart Movable Type"
       },
       "sev": "high",
-      "days": 6,
+      "days": 7,
       "active": true,
       "desc": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request."
     },
@@ -83,7 +131,7 @@
         "ru": "Эксплуатируемая уязвимость · Six Apart Movable Type"
       },
       "sev": "high",
-      "days": 6,
+      "days": 7,
       "active": true,
       "desc": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints."
     },
@@ -95,57 +143,9 @@
         "ru": "Эксплуатируемая уязвимость · ServiceNow ServiceNow AI Platform"
       },
       "sev": "high",
-      "days": 7,
+      "days": 8,
       "active": true,
       "desc": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and "
-    },
-    {
-      "name": "CVE-2026-145459",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · Apple iOS and iPadOS",
-        "ru": "Эксплуатируемая уязвимость · Apple iOS and iPadOS"
-      },
-      "sev": "high",
-      "days": 7,
-      "active": true,
-      "desc": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution."
-    },
-    {
-      "name": "CVE-2026-152070",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · Acronis Acronis Backup",
-        "ru": "Эксплуатируемая уязвимость · Acronis Acronis Backup"
-      },
-      "sev": "high",
-      "days": 11,
-      "active": true,
-      "desc": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation."
-    },
-    {
-      "name": "CVE-2026-152079",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · Acronis Acronis Backup",
-        "ru": "Эксплуатируемая уязвимость · Acronis Acronis Backup"
-      },
-      "sev": "high",
-      "days": 11,
-      "active": true,
-      "desc": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation."
-    },
-    {
-      "name": "CVE-2026-146888",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · Mitel MiCollab",
-        "ru": "Эксплуатируемая уязвимость · Mitel MiCollab"
-      },
-      "sev": "high",
-      "days": 11,
-      "active": true,
-      "desc": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled"
     }
   ]
 }
