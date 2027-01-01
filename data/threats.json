@@ -1,8 +1,20 @@
 {
   "source": "CISA Known Exploited Vulnerabilities Catalog",
   "sourceUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "items": [
+    {
+      "name": "CVE-2026-160777",
+      "cat": "vulnerability",
+      "type": {
+        "en": "Exploited vulnerability · Halo Service Solutions HaloPSA",
+        "ru": "Эксплуатируемая уязвимость · Halo Service Solutions HaloPSA"
+      },
+      "sev": "high",
+      "days": 1,
+      "active": true,
+      "desc": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import funct"
+    },
     {
       "name": "CVE-2026-107105",
       "cat": "vulnerability",
@@ -11,7 +23,7 @@
         "ru": "Эксплуатируемая уязвимость · Trellix Trellix HX Console"
       },
       "sev": "high",
-      "days": 1,
+      "days": 2,
       "active": true,
       "desc": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to b"
     },
@@ -23,7 +35,7 @@
         "ru": "Эксплуатируемая уязвимость · Broadcom VMware vCenter"
       },
       "sev": "high",
-      "days": 1,
+      "days": 2,
       "active": true,
       "desc": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCe"
     },
@@ -35,7 +47,7 @@
         "ru": "Эксплуатируемая уязвимость · Trellix Trellix HX Console"
       },
       "sev": "high",
-      "days": 1,
+      "days": 2,
       "active": true,
       "desc": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-si"
     },
@@ -47,7 +59,7 @@
         "ru": "Эксплуатируемая уязвимость · Trellix Trellix HX Console"
       },
       "sev": "high",
-      "days": 1,
+      "days": 2,
       "active": true,
       "desc": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and g"
     },
@@ -59,7 +71,7 @@
         "ru": "Эксплуатируемая уязвимость · PaperCut PaperCut NG/MF"
       },
       "sev": "high",
-      "days": 1,
+      "days": 2,
       "active": true,
       "desc": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected appli"
     },
@@ -71,7 +83,7 @@
         "ru": "Эксплуатируемая уязвимость · PaperCut PaperCut NG/MF"
       },
       "sev": "high",
-      "days": 1,
+      "days": 2,
       "active": true,
       "desc": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings."
     },
@@ -83,7 +95,7 @@
         "ru": "Эксплуатируемая уязвимость · PaperCut NG/MF"
       },
       "sev": "high",
-      "days": 1,
+      "days": 2,
       "active": true,
       "desc": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account."
     },
@@ -95,7 +107,7 @@
         "ru": "Эксплуатируемая уязвимость · PaperCut MF"
       },
       "sev": "high",
-      "days": 1,
+      "days": 2,
       "active": true,
       "desc": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges."
     },
@@ -107,7 +119,7 @@
         "ru": "Эксплуатируемая уязвимость · Validator Nu.Validator"
       },
       "sev": "high",
-      "days": 2,
+      "days": 3,
       "active": true,
       "desc": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result"
     },
@@ -119,7 +131,7 @@
         "ru": "Эксплуатируемая уязвимость · pluginsGLPI GenericObject"
       },
       "sev": "high",
-      "days": 2,
+      "days": 3,
       "active": true,
       "desc": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into"
     },
@@ -131,21 +143,9 @@
         "ru": "Эксплуатируемая уязвимость · GLPI Project / Teclib GLPI"
       },
       "sev": "high",
-      "days": 2,
+      "days": 3,
       "active": true,
       "desc": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess fi"
-    },
-    {
-      "name": "CVE-2026-149358",
-      "cat": "vulnerability",
-      "type": {
-        "en": "Exploited vulnerability · CAREL boss Supervisors",
-        "ru": "Эксплуатируемая уязвимость · CAREL boss Supervisors"
-      },
-      "sev": "high",
-      "days": 2,
-      "active": true,
-      "desc": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successfu"
     }
   ]
 }
